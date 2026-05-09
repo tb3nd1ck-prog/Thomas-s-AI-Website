@@ -1,0 +1,213 @@
+export default function ThomasWritingAI() {
+  return (
+    <div className="min-h-screen bg-zinc-950 text-zinc-100 p-6">
+      <div className="max-w-7xl mx-auto space-y-6">
+        <header className="space-y-3">
+          <h1 className="text-5xl font-bold tracking-tight">
+            Thomas Writing AI
+          </h1>
+          <p className="text-zinc-400 text-lg max-w-3xl">
+            A personalized writing assistant that analyzes your writing style,
+            matches assignment rubrics, and helps generate human-sounding drafts.
+          </p>
+        </header>
+
+        <div className="grid lg:grid-cols-2 gap-6">
+          <section className="bg-zinc-900 border border-zinc-800 rounded-3xl p-6 space-y-4 shadow-2xl">
+            <div>
+              <h2 className="text-2xl font-semibold">1. Upload Writing Samples</h2>
+              <p className="text-zinc-400 mt-1">
+                Paste previous essays, poems, reflections, or discussion posts.
+              </p>
+            </div>
+
+            <textarea
+              placeholder="Paste your writing here..."
+              className="w-full h-64 bg-zinc-950 border border-zinc-700 rounded-2xl p-4 resize-none focus:outline-none focus:ring-2 focus:ring-white"
+            />
+
+            <div className="grid grid-cols-2 gap-4 text-sm">
+              <div className="bg-zinc-950 border border-zinc-800 rounded-2xl p-4">
+                <h3 className="font-medium mb-2">Detected Style</h3>
+                <ul className="space-y-1 text-zinc-400">
+                  <li>• Reflective tone</li>
+                  <li>• Emotional imagery</li>
+                  <li>• Varied sentence rhythm</li>
+                  <li>• Personal storytelling</li>
+                </ul>
+              </div>
+
+              <div className="bg-zinc-950 border border-zinc-800 rounded-2xl p-4">
+                <h3 className="font-medium mb-2">Humanization Settings</h3>
+                <ul className="space-y-1 text-zinc-400">
+                  <li>• Natural transitions</li>
+                  <li>• Imperfect rhythm</li>
+                  <li>• Avoid robotic phrasing</li>
+                  <li>• Preserve authenticity</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <section className="bg-zinc-900 border border-zinc-800 rounded-3xl p-6 space-y-4 shadow-2xl">
+            <div>
+              <h2 className="text-2xl font-semibold">2. Paste Assignment Rubric</h2>
+              <p className="text-zinc-400 mt-1">
+                The AI maps each rubric requirement before drafting.
+              </p>
+            </div>
+
+            <textarea
+              placeholder="Paste rubric requirements here..."
+              className="w-full h-64 bg-zinc-950 border border-zinc-700 rounded-2xl p-4 resize-none focus:outline-none focus:ring-2 focus:ring-white"
+            />
+
+            <div className="bg-zinc-950 border border-zinc-800 rounded-2xl p-4 space-y-3">
+              <h3 className="font-medium text-lg">Rubric Breakdown</h3>
+
+              <div className="space-y-2 text-sm">
+                <div className="flex items-center justify-between bg-zinc-900 rounded-xl p-3">
+                  <span>Thesis & Organization</span>
+                  <span className="text-green-400">Covered</span>
+                </div>
+
+                <div className="flex items-center justify-between bg-zinc-900 rounded-xl p-3">
+                  <span>Evidence & Analysis</span>
+                  <span className="text-yellow-400">Needs Depth</span>
+                </div>
+
+                <div className="flex items-center justify-between bg-zinc-900 rounded-xl p-3">
+                  <span>Grammar & Structure</span>
+                  <span className="text-green-400">Covered</span>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <section className="bg-zinc-900 border border-zinc-800 rounded-3xl p-6 shadow-2xl space-y-5">
+          <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+            <div>
+              <h2 className="text-3xl font-semibold">3. Generate Draft</h2>
+              <p className="text-zinc-400 mt-1">
+                Create a draft based on your voice and assignment goals.
+              </p>
+            </div>
+
+            <div className="flex gap-3 flex-wrap">
+              <button className="px-5 py-3 bg-white text-black rounded-2xl font-medium hover:opacity-90 transition">
+                Analyze Style
+              </button>
+
+              <button className="px-5 py-3 bg-zinc-800 rounded-2xl font-medium hover:bg-zinc-700 transition">
+                Generate Outline
+              </button>
+
+              <button className="px-5 py-3 bg-zinc-800 rounded-2xl font-medium hover:bg-zinc-700 transition">
+                Generate Draft
+              </button>
+            </div>
+          </div>
+
+          <div className="grid lg:grid-cols-3 gap-4">
+            <div className="bg-zinc-950 border border-zinc-800 rounded-2xl p-4 space-y-2">
+              <h3 className="font-medium">Tone</h3>
+              <select className="w-full bg-zinc-900 border border-zinc-700 rounded-xl p-2">
+                <option>Reflective</option>
+                <option>Academic</option>
+                <option>Personal</option>
+                <option>Analytical</option>
+              </select>
+            </div>
+
+            <div className="bg-zinc-950 border border-zinc-800 rounded-2xl p-4 space-y-2">
+              <h3 className="font-medium">Humanity Level</h3>
+              <input type="range" className="w-full" />
+              <p className="text-sm text-zinc-400">Balances polish with natural writing.</p>
+            </div>
+
+            <div className="bg-zinc-950 border border-zinc-800 rounded-2xl p-4 space-y-2">
+              <h3 className="font-medium">Sentence Variety</h3>
+              <input type="range" className="w-full" />
+              <p className="text-sm text-zinc-400">Controls rhythm and pacing.</p>
+            </div>
+          </div>
+
+          <textarea
+            placeholder="Generated draft will appear here..."
+            className="w-full h-96 bg-zinc-950 border border-zinc-700 rounded-2xl p-4 resize-none focus:outline-none focus:ring-2 focus:ring-white"
+          />
+        </section>
+
+        <section className="grid lg:grid-cols-2 gap-6">
+          <div className="bg-zinc-900 border border-zinc-800 rounded-3xl p-6 space-y-4 shadow-2xl">
+            <h2 className="text-2xl font-semibold">AI Style Fingerprint</h2>
+
+            <div className="space-y-3 text-sm">
+              <div className="bg-zinc-950 rounded-2xl p-4 border border-zinc-800">
+                <div className="flex justify-between mb-2">
+                  <span>Sentence Length Variation</span>
+                  <span>87%</span>
+                </div>
+                <div className="w-full bg-zinc-800 h-2 rounded-full overflow-hidden">
+                  <div className="bg-white h-full w-[87%]" />
+                </div>
+              </div>
+
+              <div className="bg-zinc-950 rounded-2xl p-4 border border-zinc-800">
+                <div className="flex justify-between mb-2">
+                  <span>Emotional Language</span>
+                  <span>91%</span>
+                </div>
+                <div className="w-full bg-zinc-800 h-2 rounded-full overflow-hidden">
+                  <div className="bg-white h-full w-[91%]" />
+                </div>
+              </div>
+
+              <div className="bg-zinc-950 rounded-2xl p-4 border border-zinc-800">
+                <div className="flex justify-between mb-2">
+                  <span>Authenticity Score</span>
+                  <span>93%</span>
+                </div>
+                <div className="w-full bg-zinc-800 h-2 rounded-full overflow-hidden">
+                  <div className="bg-white h-full w-[93%]" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="bg-zinc-900 border border-zinc-800 rounded-3xl p-6 space-y-4 shadow-2xl">
+            <h2 className="text-2xl font-semibold">Suggested AI Prompt</h2>
+
+            <div className="bg-zinc-950 border border-zinc-800 rounded-2xl p-4 text-sm leading-relaxed text-zinc-300 overflow-auto h-[350px]">
+              <p>
+                You are a writing assistant trained to emulate my writing style.
+                My writing style includes reflective thinking, emotional imagery,
+                natural sentence variation, and personal storytelling.
+              </p>
+
+              <br />
+
+              <p>
+                When writing assignments:
+              </p>
+
+              <ul className="list-disc ml-6 mt-2 space-y-2">
+                <li>Follow the rubric closely.</li>
+                <li>Avoid robotic transitions.</li>
+                <li>Use natural phrasing.</li>
+                <li>Preserve human rhythm and imperfections.</li>
+                <li>Write with emotional authenticity.</li>
+                <li>Do not sound overly formal unless requested.</li>
+              </ul>
+            </div>
+
+            <button className="w-full py-3 bg-white text-black rounded-2xl font-medium hover:opacity-90 transition">
+              Copy Prompt
+            </button>
+          </div>
+        </section>
+      </div>
+    </div>
+  )
+}
